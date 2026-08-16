@@ -1,0 +1,4 @@
+# Copy this file to repos.yml, then list the codebases for this workspace.
+# repos.yml is intentionally ignored because each harness instance may use a
+# different set of local clones.
+repositories: []

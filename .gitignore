@@ -1,0 +1,10 @@
+# Locally cloned codebases
+/repos/*
+!/repos/.gitkeep
+
+# Machine-specific repository manifest
+/repos.yml
+
+# Local service credentials and overrides
+/services/.env
+/services/*.local.*
