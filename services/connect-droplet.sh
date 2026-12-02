@@ -2,7 +2,7 @@
 set -euo pipefail
 
 script_directory="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-config_file="${DROPLET_SESSION_CONFIG:-$script_directory/connect-droplet.env}"
+config_file="${CONNECT_DROPLET_CONFIG:-$script_directory/connect-droplet.env}"
 
 usage() {
   cat <<'EOF'
