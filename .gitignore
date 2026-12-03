@@ -8,3 +8,4 @@
 # Local service credentials and overrides
 /services/.env
 /services/*.local.*
+/services/connect-droplet.env
